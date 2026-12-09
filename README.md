@@ -12,7 +12,7 @@
 - 🌱 I’m currently diving deep into **Laravel** and **Next.js**
 - 💬 Ask me about **Frontend Development, UI Design, or Mobile Apps**
 - 📫 Reach me at: **redtegar123@gmail.com**
-- ⚡ Fun fact: **I have a great sense of humor!**
+- ⚡ Fun fact: **I have a great sense of humor!!**
 
 ---
 
