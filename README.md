@@ -54,16 +54,21 @@
 ---
 
 ### 📊 GitHub Stats
-
+ 
 <p align="center">
   <a href="https://github.com/tegaridwan">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=tegaridwan&theme=dark&hide_border=true" alt="Tegar's GitHub Streak" />
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=Tegaridwan&theme=vision-friendly-dark" alt="tegaridwan" />
   </a>
 </p>
 <p align="center">
+  <a href="https://github.com/tegaridwan">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs?username=Tegaridwan&show_icons=true&locale=en&layout=compact&theme=vision-friendly-dark" alt="tegaridwan" />
+  </a>
+</p>
+<!-- <p align="center">
   <a href="https://github.com/tegaridwan">
     <img src="https://github-readme-stats.vercel.app/api?username=tegaridwan&show_icons=true&theme=dark&hide_border=true" alt="" />
   </a>
-</p>
+</p> -->
 
 
